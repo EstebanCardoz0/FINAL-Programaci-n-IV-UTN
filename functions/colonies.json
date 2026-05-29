@@ -1,0 +1,490 @@
+{
+  "colonies": [
+    [
+      {
+        "id": 1,
+        "name": "Nova Prime",
+        "workers": 120,
+        "technology": 60,
+        "energy": 100,
+        "mineral": 0,
+        "food": 0,
+        "xp": 0,
+        "level": 1
+      },
+      {
+        "id": 2,
+        "name": "optimus",
+        "workers": 125,
+        "technology": 50,
+        "energy": 100,
+        "mineral": 0,
+        "food": 0,
+        "xp": 0,
+        "level": 1
+      },
+      {
+        "id": 3,
+        "name": "Eugenia Colonia",
+        "workers": 125,
+        "technology": 50,
+        "energy": 100,
+        "mineral": 0,
+        "food": 0,
+        "xp": 0,
+        "level": 1
+      }
+    ],
+    [
+      [
+        {
+          "id": 1,
+          "name": "Nova Prime",
+          "workers": 120,
+          "technology": 60,
+          "energy": 100,
+          "mineral": 0,
+          "food": 0,
+          "xp": 0,
+          "level": 1
+        },
+        {
+          "id": 2,
+          "name": "optimus",
+          "workers": 125,
+          "technology": 50,
+          "energy": 100,
+          "mineral": 0,
+          "food": 0,
+          "xp": 0,
+          "level": 1
+        },
+        {
+          "id": 3,
+          "name": "Eugenia Colonia",
+          "workers": 125,
+          "technology": 50,
+          "energy": 100,
+          "mineral": 0,
+          "food": 0,
+          "xp": 0,
+          "level": 1
+        }
+      ],
+      {
+        "id": 2,
+        "name": "optimus",
+        "workers": 125,
+        "technology": 50,
+        "energy": 100,
+        "mineral": 0,
+        "food": 0,
+        "xp": 0,
+        "level": 1
+      },
+      {
+        "id": 3,
+        "name": "Eugenia Colonia",
+        "workers": 125,
+        "technology": 50,
+        "energy": 100,
+        "mineral": 0,
+        "food": 0,
+        "xp": 0,
+        "level": 1
+      }
+    ],
+    {
+      "id": 3,
+      "name": "Eugenia Colonia",
+      "workers": 125,
+      "technology": 50,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "auto Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "auto Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "Colonia de vacaciones Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "auto Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "Colonia de vacaciones Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "auto Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "Colonia de vacaciones Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "auto Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "Colonia de vacaciones Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "auto Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    },
+    {
+      "id": null,
+      "name": "Colonia de vacaciones Prime",
+      "workers": 121,
+      "technology": 61,
+      "energy": 100,
+      "mineral": 0,
+      "food": 0,
+      "xp": 0,
+      "level": 1
+    }
+  ],
+  "planets": [
+    {
+      "id": 1,
+      "name": "Kepler-22",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 2,
+      "name": "Euge-22",
+      "difficulty": 5,
+      "mineralRate": 1,
+      "foodRate": 1,
+      "energyCost": 20,
+      "risk": 1
+    },
+    {
+      "id": 3,
+      "name": "Melmac",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 4,
+      "name": "Namek",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 5,
+      "name": "Melmac",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 6,
+      "name": "Namek",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 7,
+      "name": "Melmac",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 8,
+      "name": "Namek",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 9,
+      "name": "Melmac",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 10,
+      "name": "Namek",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 11,
+      "name": "Melmac",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    },
+    {
+      "id": 12,
+      "name": "Namek",
+      "difficulty": 6,
+      "mineralRate": 1.5,
+      "foodRate": 1.2,
+      "energyCost": 20,
+      "risk": 0.2
+    }
+  ],
+  "expeditions": [
+    {
+      "id": 1,
+      "colonyId": "1",
+      "planetId": "2",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:30:11.003Z"
+    },
+    {
+      "id": 2,
+      "colonyId": "2",
+      "planetId": "1",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:30:32.072Z"
+    },
+    {
+      "id": 3,
+      "colonyId": "null",
+      "planetId": "5",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:44:15.876Z"
+    },
+    {
+      "id": 4,
+      "colonyId": "null",
+      "planetId": "6",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:44:15.898Z"
+    },
+    {
+      "id": 5,
+      "colonyId": "null",
+      "planetId": "7",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:46:48.407Z"
+    },
+    {
+      "id": 6,
+      "colonyId": "null",
+      "planetId": "8",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:46:48.422Z"
+    },
+    {
+      "id": 7,
+      "colonyId": "null",
+      "planetId": "9",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:48:02.262Z"
+    },
+    {
+      "id": 8,
+      "colonyId": "null",
+      "planetId": "10",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:48:02.273Z"
+    },
+    {
+      "id": 9,
+      "colonyId": "null",
+      "planetId": "11",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:49:28.947Z"
+    },
+    {
+      "id": 10,
+      "colonyId": "null",
+      "planetId": "12",
+      "success": true,
+      "mineralsObtained": null,
+      "foodObtained": null,
+      "createdAt": "2026-03-05T22:49:28.971Z"
+    }
+  ],
+  "competitions": [
+    {
+      "id": 1,
+      "colonyA": 1,
+      "colonyB": 2,
+      "powerA": null,
+      "powerB": null,
+      "createdAt": "2026-03-05T21:52:45.233Z"
+    },
+    {
+      "id": 2,
+      "colonyA": 3,
+      "colonyB": 2,
+      "powerA": null,
+      "powerB": null,
+      "createdAt": "2026-03-05T21:54:15.830Z"
+    },
+    {
+      "id": 3,
+      "colonyA": 3,
+      "colonyB": 2,
+      "powerA": null,
+      "powerB": null,
+      "createdAt": "2026-03-05T21:54:47.239Z"
+    },
+    {
+      "id": 4,
+      "colonyA": 3,
+      "colonyB": 2,
+      "powerA": null,
+      "powerB": null,
+      "createdAt": "2026-03-05T21:59:04.080Z"
+    },
+    {
+      "id": 5,
+      "colonyA": 3,
+      "colonyB": 2,
+      "powerA": null,
+      "powerB": null,
+      "createdAt": "2026-03-05T22:47:32.541Z"
+    },
+    {
+      "id": 6,
+      "colonyA": 3,
+      "colonyB": 2,
+      "powerA": null,
+      "powerB": null,
+      "createdAt": "2026-03-05T22:48:02.284Z"
+    },
+    {
+      "id": 7,
+      "colonyA": 3,
+      "colonyB": 2,
+      "powerA": null,
+      "powerB": null,
+      "createdAt": "2026-03-05T22:49:28.987Z"
+    }
+  ]
+}
